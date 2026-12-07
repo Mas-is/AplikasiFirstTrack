@@ -1,0 +1,43 @@
+{
+    "logs": [
+        {
+            "outputFile": "id.ismat.fittrack.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "D:\\Personal\\College\\06. Semester 6\\mobile programing\\Program\\Tugas Akhir 13-21\\FitTrack_Professional_Ismat\\FitTrack\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "0,0",
+                        "startColumns": "344,11",
+                        "startOffsets": "344,11",
+                        "endColumns": "387,344",
+                        "endOffsets": "387,344"
+                    },
+                    "to": {
+                        "startLines": "3,4",
+                        "startColumns": "4,4",
+                        "startOffsets": "104,152",
+                        "endColumns": "47,337",
+                        "endOffsets": "147,485"
+                    }
+                },
+                {
+                    "source": "D:\\Personal\\College\\06. Semester 6\\mobile programing\\Program\\Tugas Akhir 13-21\\FitTrack_Professional_Ismat\\FitTrack\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "0",
+                        "startColumns": "11",
+                        "startOffsets": "11",
+                        "endColumns": "55",
+                        "endOffsets": "55"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                }
+            ]
+        }
+    ]
+}

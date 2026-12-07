@@ -1,0 +1,7 @@
+id.ismat.fittrack.app-pngs-0 D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\build\generated\res\pngs\debug
+id.ismat.fittrack.app-resValues-1 D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\build\generated\res\resValues\debug
+id.ismat.fittrack.app-packageDebugResources-2 D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+id.ismat.fittrack.app-packageDebugResources-3 D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+id.ismat.fittrack.app-debug-4 D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\build\intermediates\merged_res\debug\mergeDebugResources
+id.ismat.fittrack.app-debug-5 D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\debug\res
+id.ismat.fittrack.app-main-6 D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\res

@@ -1,0 +1,1 @@
+<resources><style name="AppTheme" parent="BaseTheme"><item name="android:windowSplashScreenBackground">#F4F7F6</item><item name="android:windowSplashScreenAnimatedIcon">@drawable/brand_mark</item></style></resources>

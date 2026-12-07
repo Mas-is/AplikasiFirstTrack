@@ -1,0 +1,8 @@
+id.ismat.fittrack:style/BaseTheme = 0x7f040001
+id.ismat.fittrack:style/AppTheme = 0x7f040000
+id.ismat.fittrack:mipmap/ic_launcher = 0x7f030000
+id.ismat.fittrack:drawable/launcher_foreground = 0x7f020003
+id.ismat.fittrack:drawable/card = 0x7f020001
+id.ismat.fittrack:drawable/brand_mark = 0x7f020000
+id.ismat.fittrack:drawable/ic_walk = 0x7f020002
+id.ismat.fittrack:color/launcher_green = 0x7f010000

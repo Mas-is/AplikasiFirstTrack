@@ -1,0 +1,7 @@
+#Mon Dec 07 22:29:26 WIB 2026
+base.0=D\:\\Personal\\College\\06. Semester 6\\mobile programing\\Program\\Tugas Akhir 13-21\\FitTrack_Professional_Ismat\\FitTrack\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.1=D\:\\Personal\\College\\06. Semester 6\\mobile programing\\Program\\Tugas Akhir 13-21\\FitTrack_Professional_Ismat\\FitTrack\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\6\\classes.dex
+path.0=0/classes.dex
+path.1=6/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

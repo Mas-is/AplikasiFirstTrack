@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_green">#059669</color>
+    <style name="AppTheme" parent="BaseTheme"/>
+    <style name="BaseTheme" parent="android:style/Theme.Material.Light.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:colorAccent">#059669</item><item name="android:windowBackground">#F4F7F6</item><item name="android:statusBarColor">#F4F7F6</item><item name="android:windowLightStatusBar">true</item></style>
+</resources>

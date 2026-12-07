@@ -1,0 +1,111 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:1:1-9:12
+INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:1:1-9:12
+INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:1:1-9:12
+INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:1:1-9:12
+	package
+		INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.WAKE_LOCK
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:2-64
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:19-62
+uses-permission#android.permission.ACTIVITY_RECOGNITION
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:64-137
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:81-135
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:137-208
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:154-206
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:208-279
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:225-277
+uses-permission#android.permission.FOREGROUND_SERVICE_HEALTH
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:279-357
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:296-355
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:357-432
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:2:374-430
+application
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:3:2-8:16
+INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:3:2-8:16
+	android:extractNativeLibs
+		INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml
+	android:label
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:3:47-71
+	android:roundIcon
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:3:107-146
+	android:icon
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:3:72-106
+	android:allowBackup
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:3:147-174
+	android:theme
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:3:15-46
+activity#id.ismat.fittrack.MainActivity
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:4:2-217
+	android:exported
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:4:41-64
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:4:12-40
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:4:65-206
+action#android.intent.action.MAIN
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:4:80-131
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:4:88-129
+category#android.intent.category.LAUNCHER
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:4:131-190
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:4:141-188
+service#id.ismat.fittrack.TrackingService
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:5:2-108
+	android:exported
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:5:82-106
+	android:foregroundServiceType
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:5:43-81
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:5:11-42
+receiver#id.ismat.fittrack.ReminderReceiver
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:6:2-71
+	android:exported
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:6:45-69
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:6:12-44
+receiver#id.ismat.fittrack.BootReceiver
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:7:2-287
+	android:exported
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:7:41-65
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:7:12-40
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:7:66-276
+action#android.intent.action.BOOT_COMPLETED
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:7:81-142
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:7:89-140
+action#android.intent.action.TIME_SET
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:7:142-197
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:7:150-195
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:7:197-260
+	android:name
+		ADDED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml:7:205-258
+uses-sdk
+INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml
+INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Personal\College\06. Semester 6\mobile programing\Program\Tugas Akhir 13-21\FitTrack_Professional_Ismat\FitTrack\app\src\main\AndroidManifest.xml
